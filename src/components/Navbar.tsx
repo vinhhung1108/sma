@@ -50,17 +50,17 @@ export default function Navbar() {
             </Link>
           </li>
           <li>
-            <Link href="#" className="hover:underline">
+            <Link href="/#dich-vu" className="hover:underline">
               Dịch Vụ
             </Link>
           </li>
           <li>
-            <Link href="#" className="hover:underline">
+            <Link href="/#du-an" className="hover:underline">
               Dự Án
             </Link>
           </li>
           <li>
-            <Link href="/contact" className="hover:underline">
+            <Link href="/#lien-he" className="hover:underline">
               Liên Hệ
             </Link>
           </li>
