@@ -6,11 +6,11 @@ const projects = [
     title: "Căn hộ anh Thắng",
     location: "Lô 41 An Đồn 4",
     imageCount: 13,
-    cover: "/DU_AN/CAN HO ANH THANG _ LO 41 AN DON 4/IMG_2275.jpg",
+    cover: "/DU_AN/can-ho-anh-thang-lo-41-an-don-4/img-2275.jpg",
     previews: [
-      "/DU_AN/CAN HO ANH THANG _ LO 41 AN DON 4/IMG_2291.jpg",
-      "/DU_AN/CAN HO ANH THANG _ LO 41 AN DON 4/IMG_2310.jpg",
-      "/DU_AN/CAN HO ANH THANG _ LO 41 AN DON 4/IMG_2330.jpg",
+      "/DU_AN/can-ho-anh-thang-lo-41-an-don-4/img-2291.jpg",
+      "/DU_AN/can-ho-anh-thang-lo-41-an-don-4/img-2310.jpg",
+      "/DU_AN/can-ho-anh-thang-lo-41-an-don-4/img-2330.jpg",
     ],
   },
   {
@@ -18,11 +18,11 @@ const projects = [
     location: "72 Phan Trọng Tuệ",
     imageCount: 5,
     cover:
-      "/DU_AN/CAN HO ANH THANH HA NOI_ 72 PHAN TRONG TUE/z6487093721338_b0f4e47b955c7fef89b931e196ba68af.jpg",
+      "/DU_AN/can-ho-anh-thanh-ha-noi-72-phan-trong-tue/z6487093721338-b0f4e47b955c7fef89b931e196ba68af.jpg",
     previews: [
-      "/DU_AN/CAN HO ANH THANH HA NOI_ 72 PHAN TRONG TUE/z6487093723746_3b4357cb5009033de9a72291d79dd193.jpg",
-      "/DU_AN/CAN HO ANH THANH HA NOI_ 72 PHAN TRONG TUE/z6487093745863_5b0e5641102e9fc00cfb60a7ba76e600.jpg",
-      "/DU_AN/CAN HO ANH THANH HA NOI_ 72 PHAN TRONG TUE/z6487148362640_e10ca3a94aa845b64e852973a2efeb84.jpg",
+      "/DU_AN/can-ho-anh-thanh-ha-noi-72-phan-trong-tue/z6487093723746-3b4357cb5009033de9a72291d79dd193.jpg",
+      "/DU_AN/can-ho-anh-thanh-ha-noi-72-phan-trong-tue/z6487093745863-5b0e5641102e9fc00cfb60a7ba76e600.jpg",
+      "/DU_AN/can-ho-anh-thanh-ha-noi-72-phan-trong-tue/z6487148362640-e10ca3a94aa845b64e852973a2efeb84.jpg",
     ],
   },
   {
@@ -30,11 +30,11 @@ const projects = [
     location: "12 Vũ Văn Dũng",
     imageCount: 10,
     cover:
-      "/DU_AN/CAN HO LUU TRU CHU ANH_ 12 Vu Van Dung/z6483412095567_dd221d18021ad33c36a265acf72393a4.jpg",
+      "/DU_AN/can-ho-luu-tru-chu-anh-12-vu-van-dung/z6483412095567-dd221d18021ad33c36a265acf72393a4.jpg",
     previews: [
-      "/DU_AN/CAN HO LUU TRU CHU ANH_ 12 Vu Van Dung/z6483412107959_84bb729d4ac50ee79fd6dd2f696f4446.jpg",
-      "/DU_AN/CAN HO LUU TRU CHU ANH_ 12 Vu Van Dung/z6483412121154_978d38c3879b649264549216ef200fc7.jpg",
-      "/DU_AN/CAN HO LUU TRU CHU ANH_ 12 Vu Van Dung/z6483412248655_b08d801cc1ce830d54ee7f66b61e48df.jpg",
+      "/DU_AN/can-ho-luu-tru-chu-anh-12-vu-van-dung/z6483412107959-84bb729d4ac50ee79fd6dd2f696f4446.jpg",
+      "/DU_AN/can-ho-luu-tru-chu-anh-12-vu-van-dung/z6483412121154-978d38c3879b649264549216ef200fc7.jpg",
+      "/DU_AN/can-ho-luu-tru-chu-anh-12-vu-van-dung/z6483412248655-b08d801cc1ce830d54ee7f66b61e48df.jpg",
     ],
   },
   {
@@ -42,11 +42,11 @@ const projects = [
     location: "24 Lê Hữu Trác, An Lộc",
     imageCount: 7,
     cover:
-      "/DU_AN/NHA CHI HAI ANH LOC. 24 LE HUU TRAC/z7762099567570_ab7189aac3e60e417c6758e60614895e.jpg",
+      "/DU_AN/nha-chi-hai-anh-loc/z7762099567570-ab7189aac3e60e417c6758e60614895e.jpg",
     previews: [
-      "/DU_AN/NHA CHI HAI ANH LOC. 24 LE HUU TRAC/z7762099582743_39924d612374f024bae13a02eceaea86.jpg",
-      "/DU_AN/NHA CHI HAI ANH LOC. 24 LE HUU TRAC/z7762099591082_4538fec69d092d977815c2cc493f34ce.jpg",
-      "/DU_AN/NHA CHI HAI ANH LOC. 24 LE HUU TRAC/z7762099603064_b64a973b3b98d952415ef473b7e514f0.jpg",
+      "/DU_AN/nha-chi-hai-anh-loc/z7762099582743-39924d612374f024bae13a02eceaea86.jpg",
+      "/DU_AN/nha-chi-hai-anh-loc/z7762099591082-4538fec69d092d977815c2cc493f34ce.jpg",
+      "/DU_AN/nha-chi-hai-anh-loc/z7762099603064-b64a973b3b98d952415ef473b7e514f0.jpg",
     ],
   },
   {
@@ -54,11 +54,11 @@ const projects = [
     location: "K49-03 Nguyễn Văn Thoại",
     imageCount: 10,
     cover:
-      "/DU_AN/NHA O A LONG_ K49-03 NGUYEN VAN THOAI/z6434059332101_f56d887c425b7353c9ba65779d844a7c.jpg",
+      "/DU_AN/nha-o-a-long-k49-03-nguyen-van-thoai/z6434059332101-f56d887c425b7353c9ba65779d844a7c.jpg",
     previews: [
-      "/DU_AN/NHA O A LONG_ K49-03 NGUYEN VAN THOAI/z6434059368150_8e8765662fc76d3d0dbd2e7eb30b43b7.jpg",
-      "/DU_AN/NHA O A LONG_ K49-03 NGUYEN VAN THOAI/z6434059428271_18c92d8c844e93b502b8a4bf8aa6b842.jpg",
-      "/DU_AN/NHA O A LONG_ K49-03 NGUYEN VAN THOAI/z6434059430766_e23be630339e464ac7a82f98e3128c6a.jpg",
+      "/DU_AN/nha-o-a-long-k49-03-nguyen-van-thoai/z6434059368150-8e8765662fc76d3d0dbd2e7eb30b43b7.jpg",
+      "/DU_AN/nha-o-a-long-k49-03-nguyen-van-thoai/z6434059428271-18c92d8c844e93b502b8a4bf8aa6b842.jpg",
+      "/DU_AN/nha-o-a-long-k49-03-nguyen-van-thoai/z6434059430766-e23be630339e464ac7a82f98e3128c6a.jpg",
     ],
   },
   {
@@ -66,11 +66,11 @@ const projects = [
     location: "268 Nguyễn Hiến Lê",
     imageCount: 9,
     cover:
-      "/DU_AN/NHA O A QUOC VIET. 268  nguyen hien le/z3843999454857_dd6abc6db32d41ba9ec65b7e28816695.jpg",
+      "/DU_AN/nha-o-a-quoc-viet/z3843999454857-dd6abc6db32d41ba9ec65b7e28816695.jpg",
     previews: [
-      "/DU_AN/NHA O A QUOC VIET. 268  nguyen hien le/z3843999463155_3027c6310496b35136ed955d9ed101f8.jpg",
-      "/DU_AN/NHA O A QUOC VIET. 268  nguyen hien le/z6475917921353_5346d850304892536e35e923f0417f6b.jpg",
-      "/DU_AN/NHA O A QUOC VIET. 268  nguyen hien le/z6475917934608_23ebd905a55dba7f3c92667b3c0fa274.jpg",
+      "/DU_AN/nha-o-a-quoc-viet/z3843999463155-3027c6310496b35136ed955d9ed101f8.jpg",
+      "/DU_AN/nha-o-a-quoc-viet/z6475917921353-5346d850304892536e35e923f0417f6b.jpg",
+      "/DU_AN/nha-o-a-quoc-viet/z6475917934608-23ebd905a55dba7f3c92667b3c0fa274.jpg",
     ],
   },
   {
@@ -78,11 +78,11 @@ const projects = [
     location: "Lô 87, 88 Cồn Dầu 14",
     imageCount: 11,
     cover:
-      "/DU_AN/NHA O CHU CHUONG. LO 87,88 CON DAU 14/z6434059325203_377aea992be6a1ddaf484bb05eebd3c8.jpg",
+      "/DU_AN/nha-o-chu-chuong/z6434059325203-377aea992be6a1ddaf484bb05eebd3c8.jpg",
     previews: [
-      "/DU_AN/NHA O CHU CHUONG. LO 87,88 CON DAU 14/z6434079014835_1b5c9751da035c8ecbc2d791ad4c5e08.jpg",
-      "/DU_AN/NHA O CHU CHUONG. LO 87,88 CON DAU 14/z6442010475710_392b74c0b892675f08aa72b16ec81561.jpg",
-      "/DU_AN/NHA O CHU CHUONG. LO 87,88 CON DAU 14/z6442010657722_cd5ba4ce80b7bd8742a8a90259d61553.jpg",
+      "/DU_AN/nha-o-chu-chuong/z6434079014835-1b5c9751da035c8ecbc2d791ad4c5e08.jpg",
+      "/DU_AN/nha-o-chu-chuong/z6442010475710-392b74c0b892675f08aa72b16ec81561.jpg",
+      "/DU_AN/nha-o-chu-chuong/z6442010657722-cd5ba4ce80b7bd8742a8a90259d61553.jpg",
     ],
   },
   {
@@ -90,11 +90,11 @@ const projects = [
     location: "72 Phan Huy Chú",
     imageCount: 8,
     cover:
-      "/DU_AN/NHA O CHU SON. 72 PHAN HUY CHU/z6442000455565_10a2dc5d3aa4eac369f900e63ddf43d6.jpg",
+      "/DU_AN/nha-o-chu-son/z6442000455565-10a2dc5d3aa4eac369f900e63ddf43d6.jpg",
     previews: [
-      "/DU_AN/NHA O CHU SON. 72 PHAN HUY CHU/z6442032911863_823a5296608224785b8b1316fd108367.jpg",
-      "/DU_AN/NHA O CHU SON. 72 PHAN HUY CHU/z6442032929588_fbdf1a7eecf12e590c64933b0ad1784e.jpg",
-      "/DU_AN/NHA O CHU SON. 72 PHAN HUY CHU/z6487148258671_a16ac887b5ce683e034c6d2db035bb9e.jpg",
+      "/DU_AN/nha-o-chu-son/z6442032911863-823a5296608224785b8b1316fd108367.jpg",
+      "/DU_AN/nha-o-chu-son/z6442032929588-fbdf1a7eecf12e590c64933b0ad1784e.jpg",
+      "/DU_AN/nha-o-chu-son/z6487148258671-a16ac887b5ce683e034c6d2db035bb9e.jpg",
     ],
   },
   {
@@ -102,11 +102,11 @@ const projects = [
     location: "103 Nguyễn Nhược Pháp",
     imageCount: 8,
     cover:
-      "/DU_AN/SHOWROOM CPG_ 103 NGUYEN NHUOC PHAP/z3448535144033_2803f6feae5bc5e74580efd6ee91d52b.jpg",
+      "/DU_AN/showroom-cpg-103-nguyen-nhuoc-phap/z3448535144033-2803f6feae5bc5e74580efd6ee91d52b.jpg",
     previews: [
-      "/DU_AN/SHOWROOM CPG_ 103 NGUYEN NHUOC PHAP/z3465735395364_87c268cf1fee75de1fa3a4c85a56f432.jpg",
-      "/DU_AN/SHOWROOM CPG_ 103 NGUYEN NHUOC PHAP/z3531200623439_424cee99e3826c0360b593cb5fde2790.jpg",
-      "/DU_AN/SHOWROOM CPG_ 103 NGUYEN NHUOC PHAP/z3749795160803_3f77864c1979e382bbaf14bb8a3d2f44.jpg",
+      "/DU_AN/showroom-cpg-103-nguyen-nhuoc-phap/z3465735395364-87c268cf1fee75de1fa3a4c85a56f432.jpg",
+      "/DU_AN/showroom-cpg-103-nguyen-nhuoc-phap/z3531200623439-424cee99e3826c0360b593cb5fde2790.jpg",
+      "/DU_AN/showroom-cpg-103-nguyen-nhuoc-phap/z3749795160803-3f77864c1979e382bbaf14bb8a3d2f44.jpg",
     ],
   },
 ];
